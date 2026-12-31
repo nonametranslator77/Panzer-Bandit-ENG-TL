@@ -16,4 +16,3 @@ English translation patch in `.ppf` format for the Japan-exclusive PlayStation 1
 4. Select the `.ppf` file from this repository and apply it to Track 1 (`.bin`).
 5. Keep the matching `.cue` sheet in the same folder so Track 2 audio plays properly.
 6. Launch the patched image in DuckStation, RetroArch, or on PS1 hardware that runs patched backups.
-7. Check CRC on Releases.
